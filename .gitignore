@@ -1,0 +1,10 @@
+build/
+build-*/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+compile_commands.json
+data/generated/
+PLAN.md
